@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-27T23:33:00Z",
+  "updated": "2026-11-28T15:29:18Z",
   "apps": [
     {
       "id": "macmax",
@@ -50,10 +50,10 @@
         "light": "#0B7F86"
       },
       "latest": {
-        "version": "0.41.0",
-        "tag": "v0.41.0",
-        "publishedAt": "2026-11-19T11:27:06Z",
-        "url": "https://github.com/danieltamas/bton/releases/tag/v0.41.0"
+        "version": "0.42.0",
+        "tag": "v0.42.0",
+        "publishedAt": "2026-11-28T15:28:57Z",
+        "url": "https://github.com/danieltamas/bton/releases/tag/v0.42.0"
       }
     },
     {
@@ -77,10 +77,10 @@
         "light": "#1F6FD1"
       },
       "latest": {
-        "version": "0.17.3",
-        "tag": "v0.17.3",
-        "publishedAt": "2026-11-27T17:15:55Z",
-        "url": "https://github.com/danieltamas/runmyjob/releases/tag/v0.17.3"
+        "version": "0.17.4",
+        "tag": "v0.17.4",
+        "publishedAt": "2026-11-28T12:54:53Z",
+        "url": "https://github.com/danieltamas/runmyjob/releases/tag/v0.17.4"
       }
     },
     {
