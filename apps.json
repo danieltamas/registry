@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T13:31:08Z",
+  "updated": "2026-11-29T21:49:34Z",
   "apps": [
     {
       "id": "macmax",
@@ -77,10 +77,10 @@
         "light": "#1F6FD1"
       },
       "latest": {
-        "version": "0.17.5",
-        "tag": "v0.17.5",
-        "publishedAt": "2026-11-29T10:19:40Z",
-        "url": "https://github.com/danieltamas/runmyjob/releases/tag/v0.17.5"
+        "version": "0.18.1",
+        "tag": "v0.18.1",
+        "publishedAt": "2026-11-29T21:38:01Z",
+        "url": "https://github.com/danieltamas/runmyjob/releases/tag/v0.18.1"
       }
     },
     {
