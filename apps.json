@@ -110,16 +110,19 @@
     {
       "id": "rundev",
       "name": "Run.dev",
-      "kind": "terminal",
+      "kind": "menu-bar",
       "platform": "macOS and Linux",
-      "pitch": "Every local service, one dashboard.",
-      "detail": "One binary starts and watches the services of all your projects from a terminal dashboard, with no config files to babysit.",
+      "pitch": "Every local service, one menu bar.",
+      "detail": "A menu bar app and a terminal dashboard on one engine: they start and watch every project's services, with real HTTPS .local domains and one-press deploys.",
       "repo": "danieltamas/run.dev",
       "site": "https://getrun.dev",
-      "icon": "icons/rundev.png",
-      "iconShape": "full-bleed",
-      "install": "curl -fsSL https://getrun.dev/install.sh | bash",
-      "mac": null,
+      "icon": "icons/rundev-2.png",
+      "iconShape": "macos",
+      "install": "brew install --cask danieltamas/tap/rundev",
+      "mac": {
+        "bundleId": "ro.danieltamas.rundev",
+        "sourceKey": "RunDevSource"
+      },
       "hue": {
         "dark": "#45C8D4",
         "light": "#0A7C93"
