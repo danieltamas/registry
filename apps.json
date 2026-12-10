@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T11:15:00Z",
+  "updated": "2026-12-10T19:44:46Z",
   "apps": [
     {
       "id": "macmax",
@@ -50,10 +50,10 @@
         "light": "#0B7F86"
       },
       "latest": {
-        "version": "0.46.0",
-        "tag": "v0.46.0",
-        "publishedAt": "2026-12-03T16:33:51Z",
-        "url": "https://github.com/danieltamas/bton/releases/tag/v0.46.0"
+        "version": "0.46.1",
+        "tag": "v0.46.1",
+        "publishedAt": "2026-12-10T19:44:14Z",
+        "url": "https://github.com/danieltamas/bton/releases/tag/v0.46.1"
       }
     },
     {
