@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T13:21:02Z",
+  "updated": "2026-12-11T22:02:52Z",
   "apps": [
     {
       "id": "macmax",
@@ -77,10 +77,10 @@
         "light": "#1F6FD1"
       },
       "latest": {
-        "version": "0.18.1",
-        "tag": "v0.18.1",
-        "publishedAt": "2026-11-29T21:38:01Z",
-        "url": "https://github.com/danieltamas/runmyjob/releases/tag/v0.18.1"
+        "version": "0.18.2",
+        "tag": "v0.18.2",
+        "publishedAt": "2026-12-11T18:05:27Z",
+        "url": "https://github.com/danieltamas/runmyjob/releases/tag/v0.18.2"
       }
     },
     {
@@ -128,10 +128,10 @@
         "light": "#0A7C93"
       },
       "latest": {
-        "version": "0.4.5",
-        "tag": "v0.4.5",
-        "publishedAt": "2026-12-11T13:20:20Z",
-        "url": "https://github.com/danieltamas/run.dev/releases/tag/v0.4.5"
+        "version": "0.4.6",
+        "tag": "v0.4.6",
+        "publishedAt": "2026-12-11T22:02:13Z",
+        "url": "https://github.com/danieltamas/run.dev/releases/tag/v0.4.6"
       }
     },
     {
